@@ -1,0 +1,17 @@
+# DevEco/IDE配置文件
+.idea/
+*.iml
+.gradle/
+# 鸿蒙编译产物（核心过滤项）
+build/
+out/
+entry/build/
+entry/oh_modules/
+entry/node_modules/
+# 本地配置文件
+local.properties
+.env
+# 系统/日志文件
+*.log
+.DS_Store
+Thumbs.db
